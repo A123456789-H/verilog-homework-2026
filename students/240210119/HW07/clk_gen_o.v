@@ -1,4 +1,3 @@
-// CRK_G1：500Hz 分频出 1Hz/2Hz 方波；KEY0 两级同步 + 8 次采样消抖，按下输出单周期脉冲
 module CRK_G1(clk, key_n, key_pulse, blink_1hz, blink_2hz);
     input clk, key_n;
     output key_pulse, blink_1hz, blink_2hz;
